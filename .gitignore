@@ -1,0 +1,45 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Streamlit
+# We keep .streamlit/config.toml for the theme, but ignore secrets
+.streamlit/secrets.toml
+
+# Virtual Environments
+.venv/
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Agent & AI Assistant data
+.agent/
+.gemini/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary/Scratch
+scratch/
+temp/
+
+# Design & Documentation
+DESIGN-claude.md
+Documentation.md
+docs/
